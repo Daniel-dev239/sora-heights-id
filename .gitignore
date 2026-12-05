@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Environment files and secrets
+.env
+.env.*
+*.env
+
+# Editor and IDE folders
+.vscode/
+.idea/
+.vs/
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# Google Apps Script is maintained separately from this website repository.
+apps-script/
