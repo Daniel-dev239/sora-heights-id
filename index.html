@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#102d2b">
+  <meta name="description" content="Look up and download your Sora Heights Reunion participant ID card.">
+  <title>Sora Heights Reunion · ID Card</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Sora Heights Reunion home">
+        <span class="brand-mark" aria-hidden="true">SH</span>
+        <span>Sora Heights <span class="brand-light">Reunion</span></span>
+      </a>
+      <a class="header-link" id="registration-link" href="#">Register for the reunion <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <section class="hero" id="top" aria-labelledby="page-title">
+      <p class="eyebrow"><span class="eyebrow-dot"></span> YOUR REUNION, YOUR STORY</p>
+      <h1 id="page-title">A little piece of<br><span>home, wherever you go.</span></h1>
+      <p class="hero-copy">Find your participant details and create your official Sora Heights Reunion ID card.</p>
+    </section>
+
+    <section class="lookup-panel" aria-labelledby="lookup-title">
+      <div class="panel-heading">
+        <div class="step-number" aria-hidden="true">01</div>
+        <div><h2 id="lookup-title">Find your ID card</h2><p>Enter the details you used when registering.</p></div>
+      </div>
+      <form id="lookup-form" novalidate>
+        <div class="form-grid">
+          <div class="field-group">
+            <label for="registration-number">Registration number</label>
+            <input id="registration-number" name="registrationNumber" type="text" autocomplete="off" placeholder="e.g. SHR-2026-001" required aria-describedby="registration-hint">
+            <span class="field-hint" id="registration-hint">Use the number from your registration confirmation.</span>
+          </div>
+          <div class="field-group">
+            <label for="email-address">Email address</label>
+            <input id="email-address" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          </div>
+        </div>
+        <button class="button button-primary" id="lookup-button" type="submit"><span>Find my card</span><span aria-hidden="true">→</span></button>
+        <div class="status-message" id="status-message" role="status" aria-live="polite" hidden></div>
+      </form>
+    </section>
+
+    <section class="result-section" id="result-section" aria-labelledby="result-title" hidden>
+      <div class="result-heading"><div><p class="eyebrow">READY FOR THE REUNION</p><h2 id="result-title">Your ID card</h2></div><span class="verified-label"><span aria-hidden="true">✓</span> Participant verified</span></div>
+      <div class="card-stage">
+        <div class="card-scale-container" id="card-scale-container">
+          <div class="card-scale-inner" id="card-scale-inner">
+          <article class="id-card" id="id-card" aria-label="Sora Heights Reunion participant ID card">
+          <div class="card-topline"><img class="card-logo" src="assets/logo.png" alt="Sora Heights Reunion logo"><span class="card-edition">OFFICIAL PARTICIPANT</span></div>
+          <div class="card-title">SORA HEIGHTS<br><span>REUNION</span></div>
+          <div class="photo-frame"><img id="participant-photo" src="" alt="Participant portrait"><div class="photo-fallback" id="photo-fallback" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="35" r="18"></circle><path d="M15 94c2-23 16-36 35-36s33 13 35 36"></path></svg><span>PHOTO</span></div></div>
+          <div class="participant-block"><p class="participant-name" id="participant-name">Participant Name</p><p class="participant-reg">REGISTRATION <span id="participant-reg-number">SHR-000000</span></p></div>
+          <div class="card-divider"></div>
+          <div class="card-footer"><div class="qr-wrap"><div id="qr-code" aria-label="Participant verification QR code"></div><span>SCAN TO VERIFY</span></div><div class="date-block"><span>WE’LL SEE YOU</span><strong id="program-date">INSERT DATE HERE</strong><span>SORA HEIGHTS · 2026</span></div></div>
+          <div class="card-decoration" aria-hidden="true"></div>
+          </article>
+          </div>
+        </div>
+      </div>
+      <button class="button button-download" id="download-button" type="button"><span class="download-icon" aria-hidden="true">↓</span><span>Download ID card</span></button>
+      <p class="download-note">A high-quality image, ready to save and share.</p>
+    </section>
+
+    <footer class="site-footer"><span>Made for the moments that bring us back.</span><span>© <span id="footer-year">2026</span> Sora Heights Reunion</span></footer>
+  </main>
+</body>
+</html>
