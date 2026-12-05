@@ -1,6 +1,6 @@
 /* All website-specific settings live here. */
 const CONFIG = Object.freeze({
-  APPS_SCRIPT_URL: "https://script.google.com/macros/s/AKfycbyu-szZrhilamGzPzGwwz_lKJqHA4vd_PL2ooOpJ-Gm08kkhLsCH7ILBAgIigChfN3B/exec", // Paste the deployed Apps Script /exec URL here.
+  APPS_SCRIPT_URL: "https://script.google.com/macros/s/AKfycbz3nPr1WZLRMVGdGEdZoft2RJnuJVaRwV6OWyWwCh0LCVYV-SuP5EAEfrQ8ewXF1h9t/exec", // Paste the deployed Apps Script /exec URL here.
   GOOGLE_FORM_URL: "https://docs.google.com/forms/d/e/1FAIpQLSeeFJ8uEXVRqpZ6MLzwsB0ZDE08VK6f__GTUvRRqSSiH4qd3g/viewform?usp=header", // Replace with your registration form.
   PROGRAM_DATE: "15TH - 18TH DECEMBER 2026",
   PROGRAM_NAME: "SORA HEIGHTS REUNION",
